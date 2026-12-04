@@ -144,9 +144,10 @@ La **limpieza de datos** (*Data Cleaning*) es el proceso de identificar, corregi
 
 
 
-
 ---
-@gotocode{title_transition: "Manos a la Obra"}
+@include{path="../slides/recomendations.md"}
+---
+@gotocode{}
 
 # Escanea el código para los materiales de la clase
 

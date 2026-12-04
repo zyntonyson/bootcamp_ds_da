@@ -47,7 +47,10 @@
 ---
 
 
-@gotocode{title_transition: "Momento de trabajar en equipo"}
+---
+@include{path="../../../slides/recomendations.md"}
+---
+@gotocode{}
 
 # ¡A trabajar en equipo!
 

@@ -1,4 +1,4 @@
-@objectives{}
+@objectives{title_transition: "Momento de trabajar en equipo"}
 
 # 📝 Disfrutarás más la sesión si:
 
