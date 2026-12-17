@@ -60,7 +60,6 @@ Vivo en Mérida, Yucatán 🌴 y tengo más de **10 años de experiencia en el m
   - ✅ Qué tengo que hacer  
   - 🙋 Cómo pedir ayuda 
 - 📊 **¿Qué hace una analista de datos?** *5 min* 
-- 🧹 **Introducción a conceptos de calidad y limpieza de datos** *20 min*
 - 🚀 **Cierre y siguientes pasos** *5 min*  
 
 ---
@@ -222,7 +221,7 @@ Puedes programar sesiones **1:1 con un tutor** para:
 
 ---
 
-@objectives{title_transition: "Recomendaciones para aprovechar al máximo tu preparación"}
+@objectives{title_transition: "Recomendaciones para aprovechar al máximo tu tiempo de estudio"}
 
 # 📚 Hábitos para aprender mejor  
 
@@ -265,12 +264,13 @@ Vivimos en la era de los datos: cada interacción digital genera información va
 # ¿Qué hace un analista de datos?
 
 - **🧹 Recolecta  y prepara la información para su análisis**
-    - El analista colecta la información que el negocio necesita para responder sus dudas o necesidades
-    - Antes de analizar, el analista prepara los datos
+    - Colecta la información que el negocio necesita para responder sus dudas o necesidades
+    - Se familiariza con los datos para entender la realidad que representan
+    - Prepara los datos para su análisis
       - Por ejemplo: quitar registros duplicados o corregir fechas mal escritas en una base de clientes  
 
 - **📊 Analiza los datos y descubre relaciones**
-    - Con técnicas estadísticas, revisamos métricas vitales para el negocio:  
+    - Con técnicas estadísticas, revisa métricas vitales para el negocio:  
       - Ejemplo: en una tienda online, definir tasa de conversión = (ventas / visitas)
     - Revisa y estudia los datos en busca de relaciones no obvias o tendencias inesperadas que ayuden al negocio a tomar mejores decisiones
 

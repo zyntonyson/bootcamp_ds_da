@@ -1,7 +1,7 @@
-@countdown{timer: 300 , title_transition: "¡Comenzamos en breve!", logo_animation: "traffic"}
+@countdown{timer: 600 , title_transition: "¡Comenzamos en breve!", logo_animation: "traffic"}
 
 # Sprint 7 Sesión 1
-## Herramientas de desarrollo de software: Entorno local para análisis de datos con Python
+## Herramientas de desarrollo de software: Entorno local para análisis de datos con Python. 
 
 ---
 

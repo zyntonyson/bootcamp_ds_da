@@ -1,6 +1,6 @@
-@countdown{timer: 600 , title_transition: "¡Comenzamos en breve!", logo_animation: "traffic"}
+@countdown{timer: 6000 , title_transition: "¡Comenzamos en breve!", logo_animation: "traffic"}
 
-# Sprint 7 Sesión 2
+# Sprint 7 Sesión 2 (Inicia 5:30 CDMX)
 ## Herramientas de desarrollo de software: Creando un dashboard con Streamlit 
 
 ---

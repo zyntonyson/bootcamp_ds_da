@@ -1,4 +1,4 @@
-@countdown{timer: 300 , title_transition: "¡Comenzamos en breve!",logo_animation: "traffic"}
+@countdown{timer: 180 , title_transition: "¡Comenzamos en breve!",logo_animation: "traffic"}
 
 # Sprint 11 
 ## Crea dashboards interactivos para stakeholders
@@ -30,10 +30,10 @@
 # Objetivos académicos de esta clase
 
 
-* 🌐 Conectar múltiples archivos CSV desde la web a Power BI.
+* 🌐 Conectar múltiples archivos CSV desde la web a Power BI y Tableau.
 * ⭐ Construir un **modelo en estrella**  para asegurar la integridad analítica.
-* 🧮 Crear **columnas calculadas y medidas** DAX (¡midiendo desde conversiones hasta el ARPU!).
-* 🎯 Aplicar la función `CALCULATE` para modificar el contexto y filtrar el embudo de marketing.
+* 🧮 Crear **columnas calculadas y medidas** usando métricas y campos calculados.
+* 🎯 Aplicar funciones para modificar el contexto de las métricas.
 * ☕ Diseñar un **dashboard interactivo** que de herramientas a los directores del Instituto Internacional de Agricultura Sostenible (IIAS) para la toma de decisiones.
 
 
